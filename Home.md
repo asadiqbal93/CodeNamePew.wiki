@@ -4,6 +4,7 @@ Asad Iqbal /
 Kho Wen How / 
 Sim Sze Min / 
 Goh Wei Ying /
+![](pewpew.png)
 
 ***
 # Overview of the Gameplay
