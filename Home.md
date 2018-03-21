@@ -1,9 +1,9 @@
 # Team and Title Details
-Lee Hon Meng
-Asad Iqbal
-Kho Wen How
-Sim Sze Min
-Goh Wei Ying
+Lee Hon Meng / 
+Asad Iqbal / 
+Kho Wen How / 
+Sim Sze Min / 
+Goh Wei Ying /
 
 ***
 # Overview of the Gameplay
