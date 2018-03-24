@@ -24,3 +24,33 @@ The target platform for our game is the PC, as it is the most common game periph
 # Gameplay
 
 ***
+# Files
+Main Folder:
+- Lab 3 - Invaders.sln: Main project file.
+- _config.yml: To set the theme, jekyll-theme-hacker.
+- readme.md: A readme file, updated with instructions.
+
+Lab 3 - Invaders Folder:
+- Direction.cs: Controls the player's movements in the game.
+- Form1.cs: Controls the start or reset of the game.
+- Game.cs: Handles setting the start parameters of the game; setting the score and wave to 0, and the Livesleft to 5. It also handles the shooting, animation, etc.
+- Invader.cs: Handles the code of the Invaders (enemies) such as their movements, spawn, etc.
+- Playership.cs: Handles the code of the player's ship such as their movements, spawn, etc.
+- Program.cs: The main start point of the application.
+- ShipType.cs: Lists the different types of ships for both the player and enemy.
+- Shot.cs: Handles the shooting functions in the game.
+- Star.cs: Creates a star.
+- Stars.cs: Creates the stars in the background using Star.cs.
+
+Resource Folder:
+- Contains the images and sprites used for the game.
+
+***
+# List of Functional Issues
+As of now, the game is still in a very young state, with many functional issues discovered and maybe more to be discovered in the future. However, as of now the functional issues are as follows.
+
+- The shooting in game is still dissatisfactory, slow and buggy.
+- The game is too plain, it is simply too repetitive and lacks any form of a challenge or proper levels in-game.
+- The game gives too many lives at the start, without the option of increasing or decreasing the difficulty, the game is too easy to beat.
+- The enemies movements in game are too linear and slow.
+***
