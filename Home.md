@@ -24,6 +24,31 @@ The target platform for our game is the PC, as it is the most common game periph
 # Gameplay
 
 ***
+# Assets
+## Images
+1. bug1
+2. bug2
+3. bug3
+4. bug4
+5. flyingsaucer1
+6. flyingsaucer2
+7. flyingsaucer3
+8. flyingsaucer4
+9. satellite1
+10. satellite2
+11. satellite3
+12. satellite4
+13. spaceship1
+14. spaceship2
+15. spaceship3
+16. spaceship4
+17. star1
+18. star2
+19. star3
+20. star4
+21. player
+
+***
 # Files
 Main Folder:
 - Lab 3 - Invaders.sln: Main project file.
