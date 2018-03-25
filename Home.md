@@ -19,6 +19,25 @@ The target platform for our game is the PC, as it is the most common game periph
 
 ***
 # User Interface
+![](wiki/if1_beforeStart.png)
+
+This is the initial interface of the game that pops up once the player opens the executable file. At the top left corner, the score and the wave of current stage will be recorded here, whereas the lives of the player is recorded at the top right corner. The difficulty of the game will increase after each stage the player wins. The game will start immediately after the player press S key.
+
+![](wiki/if2_start.png)
+
+Once the player start the game, the aliens will keep moving left and right and at the same time shooting down lasers. The player has to control the spaceship at the bottom to avoid be shot by the aliens. Also, the player has to shoot them with his own laser cannon using SPACEBAR to defeat them.
+
+![](wiki/if3_shot.png)
+
+When the spaceship get shot by the aliens, his spaceship will show some animation as shown in the image above indicating it is destroyed, then the lives of the player will decrease 1.
+
+![](wiki/if4_gameOver.png)
+
+This game over interface will show up when the player used up all the lives given.
+
+![](wiki/if5_enemyMoveDown.png)
+
+The aliens from above will move closer to the spaceship as the game proceed on in a period of time.
 
 ***
 # Gameplay
