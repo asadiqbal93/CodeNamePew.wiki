@@ -17,6 +17,12 @@ The target platform for our game is the PC, as it is the most common game periph
 ***
 # Game Screens and Flow
 
+![](wiki/flow.png)
+
+![](wiki/if1_beforeStart.png)
+
+The current state of the game is very basic, and as such there is really only one main screen to show at the moment. All gameplay takes place on this screen.
+
 ***
 # User Interface
 ![](wiki/if1_beforeStart.png)
