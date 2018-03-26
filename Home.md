@@ -104,3 +104,10 @@ As of now, the game is still in a very young state, with many functional issues 
 - The game gives too many lives at the start, without the option of increasing or decreasing the difficulty, the game is too easy to beat.
 - The enemies movements in game are too linear and slow.
 ***
+# Extensions, Ideas and Features
+
+[Extensions, Ideas and Features Trello Board](https://trello.com/b/gpzDwlcB)
+
+The ideas we have to further improve and add on to the base game can be found here. Since this list may change over time as we figure things out, we decided to link this wiki to the Trello board instead of providing a static screenshot.
+
+***
