@@ -86,7 +86,7 @@ The aliens from above will move closer to the spaceship as the game proceed on i
 33. mute.png
 34. unmute.png
 
-##Sound files
+## Sound files
 1. explosion.wav
 2. gameover.wav
 3. invaderkilled.wav
@@ -146,12 +146,13 @@ Enhancements:
 - Added sound in game
 - Added Scoreboard
 ![](wiki/Score_Board.png)
-![](wiki/ScoreBoard.png)
+![](wiki/ScoreBoard.PNG)
 - Added Game Over screen
 ![](wiki/GameOver_Screen_2.png)
 - Added pause and resume function to the game
-![](wiki/Pause_Resume.png)
+![](wiki/Pause_Resume.PNG)
 - Added Boss images
+![](wiki/boss1.png)
 
 Bug fixes:
 - Fixed bullets fire limit for player
