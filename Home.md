@@ -51,27 +51,48 @@ The aliens from above will move closer to the spaceship as the game proceed on i
 ***
 # Assets
 ## Images
-1. bug1
-2. bug2
-3. bug3
-4. bug4
-5. flyingsaucer1
-6. flyingsaucer2
-7. flyingsaucer3
-8. flyingsaucer4
-9. satellite1
-10. satellite2
-11. satellite3
-12. satellite4
-13. spaceship1
-14. spaceship2
-15. spaceship3
-16. spaceship4
-17. star1
-18. star2
-19. star3
-20. star4
-21. player
+1. bug1.png
+2. bug2.png
+3. bug3.png
+4. bug4.png
+5. flyingsaucer1.png
+6. flyingsaucer2.png
+7. flyingsaucer3.png
+8. flyingsaucer4.png
+9. satellite1.png
+10. satellite2.png
+11. satellite3.png
+12. satellite4.png
+13. spaceship1.png
+14. spaceship2.png
+15. spaceship3.png
+16. spaceship4.png
+17. star1.png
+18. star2.png
+19. star3.png
+20. star4.png
+21. player.png
+22. boss1.png
+23. boss2.png
+24. boss3.png
+25. boss4.png
+26. GameOver.png
+27. gameOver_buttons.png
+28. gameOver_score.png
+29. GameUI.png
+30. main.png
+31. pauseInterface.png
+32. scoreboardMenu.png
+33. mute.png
+34. unmute.png
+
+##Sound files
+1. explosion.wav
+2. gameover.wav
+3. invaderkilled.wav
+4. shoot.wav
+5. Mainmenu.wav
+
 
 ***
 # Files
@@ -91,15 +112,17 @@ Lab 3 - Invaders Folder:
 - Shot.cs: Handles the shooting functions in the game.
 - Star.cs: Creates a star.
 - Stars.cs: Creates the stars in the background using Star.cs.
+- UserInterface.cs: Handles the code for the user interface of the game.
+- Alien.cs: Handles the code for the boss.
 
 Resource Folder:
-- Contains the images and sprites used for the game.
+- Contains the images and sprites used for the game. Now, sound files too.
 
 ***
 # List of Functional Issues
 As of now, the game is still in a very young state, with many functional issues discovered and maybe more to be discovered in the future. However, as of now the functional issues are as follows.
 
-- The shooting in game is still dissatisfactory, slow and buggy.
+- The shooting in game is still dissatisfactory, slow and buggy. (Fixed)
 - The game is too plain, it is simply too repetitive and lacks any form of a challenge or proper levels in-game.
 - The game gives too many lives at the start, without the option of increasing or decreasing the difficulty, the game is too easy to beat.
 - The enemies movements in game are too linear and slow.
@@ -111,3 +134,27 @@ As of now, the game is still in a very young state, with many functional issues 
 The ideas we have to further improve and add on to the base game can be found here. Since this list may change over time as we figure things out, we decided to link this wiki to the Trello board instead of providing a static screenshot.
 
 ***
+
+# Recent Updates
+As of 10/4/2018:
+Enhancements:
+- Randomized enemy movement
+- Added Start menu
+![](wiki/Main_Menu.png)
+- Performed UI update
+![](wiki/UI_Update.png)
+- Added sound in game
+- Added Scoreboard
+![](wiki/Score_Board.png)
+![](wiki/ScoreBoard.png)
+- Added Game Over screen
+![](wiki/GameOver_Screen_2.png)
+- Added pause and resume function to the game
+![](wiki/Pause_Resume.png)
+- Added Boss images
+
+Bug fixes:
+- Fixed bullets fire limit for player
+- Fixed player bullets not disappearing
+- Synchronizing the mute button on the Main Menu to disable Main Menu music
+- Redirect the player to the Main Menu or Scoreboard after defeat
