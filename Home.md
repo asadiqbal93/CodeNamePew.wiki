@@ -154,14 +154,28 @@ Enhancements:
 - Added Boss images
 ![](wiki/boss1.png)
 
-As of 10/4/2018:
+As of 1/5/2018:
 Enhancements:
 - Added new sprites
+Bug:
 ![](wiki/bug1.png)
-![](wiki/bug1.png)
+Flying Saucer:
+![](wiki/flyingsaucer1.png)
+Star:
+![](wiki/star1.png)
+Satellite:
+![](wiki/satellite1.png)
+Spaceship:
+![](wiki/spaceship1.png)
+Player:
+![](wiki/player.png)
 
+How they look in game:
+![](wiki/updated_sprites.PNG)
 
 - Added boss level in game
+![](wiki/boss_level.PNG)
+
 
 Bug fixes:
 - Fixed bullets fire limit for player
