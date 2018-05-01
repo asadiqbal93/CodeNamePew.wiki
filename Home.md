@@ -154,6 +154,15 @@ Enhancements:
 - Added Boss images
 ![](wiki/boss1.png)
 
+As of 10/4/2018:
+Enhancements:
+- Added new sprites
+![](wiki/bug1.png)
+![](wiki/bug1.png)
+
+
+- Added boss level in game
+
 Bug fixes:
 - Fixed bullets fire limit for player
 - Fixed player bullets not disappearing
